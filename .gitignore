@@ -1,0 +1,22 @@
+# Ignore virtual environment stuff
+bin/
+lib/
+lib64/
+include/
+share/
+etc/
+pyvenv.cfg
+
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtualenvs
+.venv/
+env/
+venv/
+
+# System / editor junk
+.DS_Store
+.vscode/

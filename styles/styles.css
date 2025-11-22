@@ -1,0 +1,85 @@
+
+/*------------------------------------
+ GENERAL FONT AND BACKGROUND
+------------------------------------*/
+html, body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f9f9f9;
+    color: #222;
+    font-size : 18px
+}
+/*------------------------------------
+ HEADINGS
+------------------------------------*/
+h1, h2, h3 {
+    color: #2c3e50;
+    text-align : center;
+}
+/* ------------------------------------
+ STREAMLIT METRIC CONTAINERS
+------------------------------------*/
+[data-testid="metric-container"] {
+    background-color: #ffffff;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    padding: 15px;
+    margin: 5px 0;
+    text-align: center;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.04);
+}
+
+[data-testid="metric-container"] > div {
+    font-weight: bold;
+}
+/*------------------------------------
+ SLIDERS
+------------------------------------*/
+.css-1r6slb0 {
+    background-color: #ecf0f1 !important;
+    border-radius: 10px;
+}
+/*------------------------------------
+ EXPANDER BACKGROUND
+------------------------------------*/
+.st-expander {
+    background-color: #ffffff;
+    border: 1px solid #dcdcdc;
+    border-radius: 8px;
+    box-shadow: none;
+}
+/*------------------------------------
+ BUTTONS
+------------------------------------*/
+.stButton > button {
+    background-color: #2980b9;
+    color: white;
+    font-weight: 600;
+    border: none;
+    border-radius: 5px;
+    padding: 10px 16px;
+    transition: background-color 0.3s ease;
+}
+
+.stButton > button:hover {
+    background-color: #1c6690;
+}
+
+
+/*------------------------------------
+ PLOTLY CHART CONTAINER ADJUSTMENTS
+------------------------------------*/
+.stPlotlyChart {
+    border-radius: 8px;
+    padding: 10px;
+}
+
+/*------------------------------------
+ SPACING FOR SECTIONS
+------------------------------------*/
+.block-container {
+    padding-top: 2rem;
+    padding-bottom: 2rem;
+    max-width: 800px;
+    margin: auto;
+}
+
